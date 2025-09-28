@@ -12,8 +12,13 @@ export default function RootLayout() {
   return (
     <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
       <Stack>
-        <Stack.Screen name="home" options={{ headerShown: false }} />
         <Stack.Screen name="home/modal" options={{ presentation: 'modal', headerShown: false }} />
+        <Stack.Screen name="home/index" options={{ headerShown: false }} />
+        <Stack.Screen name="Login/index" options={{ headerShown: false }} />
+        <Stack.Screen name='Criar_Conta/index' options={{ headerShown: false }} />
+        <Stack.Screen name='Home_Eventos/modal' options={{ presentation: 'modal', headerShown: false }} />
+        <Stack.Screen name='Home_Eventos/index' options={{ headerShown: false }} />
+
       </Stack>
     </ThemeProvider>
   );
